@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data and training output (rebuilt by download_data.py and run.py)
+/data/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.parquet
+*.zip
+
+# Logs and temp files
+*.log
+nohup.out
+*.tmp
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tool folders and release notes (not published)
+.claude/
+.codex/
+RELEASE_NOTES_FOR_CHRISTIAN.md
